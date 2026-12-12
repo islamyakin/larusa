@@ -11,7 +11,9 @@
         "ssr": "node bootstrap/ssr/app.js",
         "types:check": "tsc --noEmit",
         "check": "vp check",
-        "check:fix": "vp check --fix"
+        "check:fix": "vp check --fix",
+        "test": "vp test run",
+        "test:e2e": "node --experimental-strip-types --no-warnings --test tests/e2e/app.e2e.mjs"
     },
     "dependencies": {
         "@inertiajs/react": "^3.8.0",
@@ -25,11 +27,13 @@
         "tailwindcss": "^4.3.3",
         "typescript": "^5.9.3",
         "vgpu": "^0.6.0",
-        "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001"
+        "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
+        "yaml": "^2.9.1"
     },
     "devDependencies": {
         "@types/node": "^22.13.5",
         "@vgpu/wgsl": "^0.6.0",
+        "axe-core": "^4.14.1",
         "concurrently": "^10.0.6",
         "laravel-vite-plugin": "^3.2.0",
         "nodemon": "3.1.11",
